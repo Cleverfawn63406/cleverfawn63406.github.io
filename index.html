@@ -1,20 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Jacob Parker | Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name | Cloud & Systems Portfolio</title>
+
   <style>
     body {
-      font-family: Arial, sans-serif;
       margin: 0;
-      padding: 0;
+      font-family: Arial, sans-serif;
       background: #0f172a;
       color: #e2e8f0;
-      text-align: center;
+      line-height: 1.6;
     }
 
     header {
-      padding: 60px 20px;
+      padding: 80px 20px;
+      text-align: center;
+      background: #111827;
     }
 
     h1 {
@@ -22,59 +25,111 @@
       margin-bottom: 10px;
     }
 
-    p {
-      font-size: 1.2rem;
+    .subtitle {
       color: #94a3b8;
+      font-size: 1.2rem;
     }
 
     .container {
-      max-width: 800px;
+      max-width: 900px;
       margin: auto;
-      padding: 20px;
+      padding: 40px 20px;
     }
 
     .card {
       background: #1e293b;
       padding: 20px;
       margin: 20px 0;
-      border-radius: 10px;
+      border-radius: 12px;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #38bdf8;
     }
 
     a {
       color: #38bdf8;
       text-decoration: none;
     }
+
+    .tag {
+      display: inline-block;
+      background: #334155;
+      padding: 5px 10px;
+      border-radius: 6px;
+      margin: 5px 5px 0 0;
+      font-size: 0.85rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
   </style>
 </head>
 
 <body>
-  <header>
-    <h1>Jacob Parker</h1>
-    <p>Computer Science Student @ FSU</p>
-  </header>
 
-  <div class="container">
-
-    <div class="card">
-      <h2>About Me</h2>
-      <p>
-        I am a CS student interested in cloud computing, DevOps, and systems engineering.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2>Projects</h2>
-      <p>More coming soon...</p>
-    </div>
-
-    <div class="card">
-      <h2>Links</h2>
-      <p>
-        <a href="https://github.com/">GitHub</a> |
-        <a href="#">LinkedIn</a>
-      </p>
-    </div>
-
+<header>
+  <h1>Jacob Parker</h1>
+  <div class="subtitle">
+    CS Student @ FSU 
   </div>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science student with an IT background interested in cloud infrastructure,
+      DevOps engineering, and secure systems design.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Tech Stack</h2>
+    <!--> <span class="tag"></span> <-->
+    <span class="tag">Linux</span>
+    <span class="tag">Git</span>
+    <span class="tag">HTML/CSS</span>
+    <span class="tag">Python</span>
+    <span class="tag">C++</span>
+    <span class="tag">Java</span>
+    <span class="tag">SQL (basic but improving)</span>
+  </div>
+
+  <div class="card">
+    <h2>Projects</h2>
+
+    <p><b>1. Make a Website (This Site)</b></p>
+    <p>
+      Use Github pages to show basic html knowledge plus its free.
+    </p>
+    <p><a href="https://github.com/">GitHub Repo</a></p>
+
+    <p style="margin-top:20px; opacity:0.6;">
+      More projects coming soon: Docker app, CI/CD pipeline, AWS infrastructure, Kubernetes system
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Links</h2>
+    <p>
+      <a href="https://github.com/">GitHub</a> |
+      <a href="#">LinkedIn</a> |
+      <a href="#">Resume (coming soon)</a>
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  Built with HTML/CSS | Hosted on GitHub Pages
+</footer>
+
 </body>
 </html>
